@@ -1,8 +1,6 @@
 package pom.DevOps.ParallelTest;
-
 import java.net.MalformedURLException;
 import java.net.URL;
-
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.chrome.ChromeOptions;
 import org.openqa.selenium.edge.EdgeOptions;
@@ -10,10 +8,8 @@ import org.openqa.selenium.firefox.FirefoxOptions;
 import org.openqa.selenium.remote.RemoteWebDriver;
 import org.testng.annotations.Parameters;
 import org.testng.annotations.Test;
-
 public class ParallelTest {
 	WebDriver driver;
-
 	@Test
 	@Parameters("browser")
 	public void crossBroserTest(String bname) throws MalformedURLException, InterruptedException {
@@ -40,6 +36,5 @@ public class ParallelTest {
 		Thread.sleep(6000);
 		System.out.println("Title: " + driver.getTitle());
 		driver.quit();
-
 	}
 }
